@@ -1,6 +1,6 @@
 # kernel_xiaomi_sm6375 — veux Android 18 (Kernel 6.1.157 spoof)
 
-Redmi Note 11E Pro / POCO M4 Pro 5G（`veux` / `peux`，SM6375）的 5.4.302 内核，
+Redmi Note 11E Pro / Redmi Note 11 Pro 5G / POCO X4 Pro 5G（`veux` / `peux`，SM6375）的 5.4.302 内核，
 基于 [Nebula](https://github.com/frost-testzone/kernel_xiaomi_sm6375) `ksu` 分支，
 回移了 Android 18（Android 17 QPR3 / DEV）bpfloader 所需的内核补丁，并对 UTS 版本号做了伪装。
 
