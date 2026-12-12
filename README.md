@@ -121,6 +121,14 @@ Program 条件未满足
 
 ---
 
+## 免责声明 / Disclaimer
+
+本内核源码未经测试，不确定是否能开机 Android 18。如果您使用，则代表您已经知悉这一点，本人不负责任。
+
+This kernel source has not been tested, and there is no guarantee that it will boot Android 18. By using it, you acknowledge that you are aware of this, and the author accepts no responsibility for any consequences.
+
+---
+
 ## 致谢
 
 - [frost-testzone/kernel_xiaomi_sm6375](https://github.com/frost-testzone/kernel_xiaomi_sm6375) — Nebula 内核基线
